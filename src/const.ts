@@ -1,0 +1,1 @@
+export const connect_db_key:string = process.env.CONNECT_DB?? "";
